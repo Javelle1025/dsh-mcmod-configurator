@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "demomod",
+  "version": "1.0.0",
+  "name": "Demo Mod",
+  "description": "Smoke test project with Tencent mirror.",
+  "authors": [
+    "Test"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/demomod/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.DemoMod"
+    ],
+    "client": [
+      "com.example.DemoModClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {}
+}
